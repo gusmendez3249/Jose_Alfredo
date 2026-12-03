@@ -61,7 +61,7 @@ dependencies {
     kapt("androidx.room:room-compiler:2.8.5")
 
     // Retrofit + Gson
-    implementation("com.squareup.retrofit2:retrofit:2.9.0")
+    implementation("com.squareup.retrofit2:retrofit:2.12.0")
     implementation("com.squareup.retrofit2:converter-gson:2.11.0")
 
     // Códigos QR reales (escaneables): boletos en el móvil y compra desde la TV
