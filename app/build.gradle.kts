@@ -78,7 +78,7 @@ dependencies {
     implementation("androidx.media3:media3-session:$media3_version")
 
     // Retrofit + Gson
-    implementation("com.squareup.retrofit2:retrofit:2.9.0")
+    implementation("com.squareup.retrofit2:retrofit:2.12.0")
     implementation("com.squareup.retrofit2:converter-gson:2.11.0")
 
     // Live Streaming (RootEncoder & RTSP Server) & Permissions
