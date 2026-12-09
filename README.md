@@ -247,5 +247,15 @@ Para desplegar y ejecutar cada módulo paso a paso con su código documentado, c
   <img width="49%" alt="Carta Cliente" src="https://github.com/user-attachments/assets/d35a5cca-0819-49d4-b265-08cf3c491a4e" />
 </div>
 
+### Carta de Validación y Aprobación del Beneficiario
+
+Carta firmada por el beneficiario (Dirección de Archivo General, Municipio de Dolores Hidalgo) y el docente el 8 de diciembre de 2026. Dictamen: **aprobado**.
+
+<p align="center">
+  <img width="32%" alt="Carta del beneficiario, página 1" src="./evidencias/carta-beneficiario/pagina-1.jpg" />
+  <img width="32%" alt="Carta del beneficiario, página 2" src="./evidencias/carta-beneficiario/pagina-2.jpg" />
+  <img width="32%" alt="Carta del beneficiario, página 3" src="./evidencias/carta-beneficiario/pagina-3.jpg" />
+</p>
+
 
 
