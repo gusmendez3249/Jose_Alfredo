@@ -12,8 +12,8 @@ android {
         applicationId = "mx.utng.festivaltrack.app"
         minSdk = 30
         targetSdk = 35
-        versionCode = 1
-        versionName = "1.0"
+        versionCode = 45
+        versionName = "4.5.0"
     }
 
     buildFeatures { compose = true }
