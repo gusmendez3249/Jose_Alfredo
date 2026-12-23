@@ -35,7 +35,7 @@ kapt {
 
 dependencies {
     implementation(project(":shared"))
-    implementation("androidx.core:core-ktx:1.12.0")
+    implementation("androidx.core:core-ktx:1.20.0")
 
     // Compose
     implementation("androidx.compose.ui:ui:1.6.1")
